@@ -1,8 +1,8 @@
 command_id: DA11.2AF111.221154|fc=1,c=14
 test_cases:
 - expected_values:
-    CT4_EOT_CALC: 46
-  response: 142AF1110462115456
+    CT4_EOT_CALC: 26
+  response: 142AF1110462115442
 - expected_values:
     CT4_EOT_CALC: 100
   response: 142AF111046211548C
